@@ -1,0 +1,8 @@
+# Ignore build artifacts
+*.o
+*.exe
+*.out
+
+# Ignore IDE/project files
+.vscode/
+*.swp
